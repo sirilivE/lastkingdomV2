@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Sinhala Kingdom — අවසන් සිංහල රාජධානිය</title>
+<link rel="stylesheet" href="css/fonts.css?v=e952700b">
+<link rel="stylesheet" href="css/style.css?v=3d68efc9">
+</head>
+<body class="menuing">
+<canvas id="game"></canvas>
+<canvas id="over"></canvas>
+<div id="vignette"></div>
+
+<div id="hud">
+  <div id="timeline"><div id="tlNow"></div></div>
+
+  <div id="rcol">
+    <div id="quest" data-act="open" data-k="goals"></div>
+  </div>
+
+  <div id="speed">
+    <button data-act="speed" data-v="0" title="Space">❚❚</button>
+    <button data-act="speed" data-v="1" class="on" title="1×"></button>
+    <button data-act="speed" data-v="2" title="2×"></button>
+    <button data-act="speed" data-v="3" title="3×"></button>
+    <button data-act="soundmenu" id="soundBtn" title="Sound"></button>
+    <button data-act="save" title="Save"></button>
+    <button data-act="pausemenu" id="menuBtn" title="Esc">☰</button>
+  </div>
+
+  <div id="soundbox" class="hidden">
+    <b id="volTitle"></b>
+    <div class="volrow"><button data-act="vol" data-v="-1">−</button><span id="volBar"></span><button data-act="vol" data-v="1">+</button></div>
+    <button data-act="voice" id="voiceBtn"></button>
+    <button data-act="sound" id="muteBtn"></button>
+  </div>
+
+  <aside id="side">
+    <nav id="tabs">
+      <button data-act="tab" data-tab="goals"></button>
+      <button data-act="tab" data-tab="people"></button>
+      <button data-act="tab" data-tab="trade"></button>
+      <button data-act="tab" data-tab="court"></button>
+      <button data-act="tab" data-tab="forces"></button>
+      <button data-act="shut" id="shutBtn">✕</button>
+    </nav>
+    <div id="panel"></div>
+  </aside>
+
+  <div id="cinema" class="hidden">
+    <div class="reel" data-act="filmSkip"><canvas width="600" height="338"></canvas><b class="ftitle"></b><p class="fcap"></p><i class="fskip">▶▶</i></div>
+    <button class="ffold" data-act="filmFold">▼</button>
+    <div id="omen" class="hidden"></div>
+    <button class="fstrip" data-act="filmOpen"></button>
+  </div>
+  <div id="coach" class="hidden"></div>
+  <div id="toasts"></div>
+  <div id="info" class="hidden"></div>
+
+  <footer id="deck">
+    <div id="ornament" class="wood"></div>
+    <div id="bench">
+      <div id="goods" data-act="vault"></div>
+      <div id="tiles"></div>
+      <div id="foot"><nav id="cats"></nav></div>
+    </div>
+    <nav id="strip"></nav>
+    <div id="mapbox" class="wood"><canvas id="mini" width="224" height="114"></canvas><div id="peek" class="hidden"><canvas width="400" height="328"></canvas><b></b><button data-act="peekShut" title="Map">✕</button></div></div>
+    <div id="scribe" class="wood"><div class="face"></div><button id="scribeMute" data-act="voice"></button><div id="book"></div></div>
+  </footer>
+
+  <div id="popbox" class="hidden"></div>
+  <div id="dialog" class="hidden"></div>
+</div>
+
+<div id="screen" class="hidden"></div>
+<noscript>This game needs JavaScript.</noscript>
+
+<script src="js/polish-config.js?v=d4e56afe"></script>
+<script src="js/data.js?v=c6d1bdbf"></script>
+<script src="js/world.js?v=1dfcf43f"></script>
+<script src="js/maps.js?v=df295404"></script>
+<script src="js/missions.js?v=4830743d"></script>
+<script src="js/missions2.js?v=96e0fe5e"></script>
+<script src="js/sim.js?v=09ed18d3"></script>
+<script src="js/omens.js?v=686a0879"></script>
+<script src="js/i18n.js?v=a5e949d1"></script>
+<script src="js/ground_pieces.js?v=4e9584fd"></script>
+<script src="js/flag_art.js?v=60762697"></script>
+<script src="js/cards.js?v=b6ef10f5"></script>
+<script src="js/render.js?v=5f5ce991"></script>
+<script src="js/scenery.js?v=943cfc4e"></script>
+<script src="js/textures.js?v=efc27c06"></script>
+<script src="js/motion.js?v=0b805425"></script>
+<script src="js/sprite_list.js?v=fbc93730"></script>
+<script src="js/sprites.js?v=678324df"></script>
+<script src="js/post.js?v=ebe561cf"></script>
+<script src="js/gl.js?v=0bb00b2f"></script>
+<script src="js/models3d.js?v=d28c8072"></script>
+<script src="js/landscape.js?v=a7e837a1"></script>
+<script src="js/fx.js?v=482330b2"></script>
+<script src="js/polish.js?v=48a80284"></script>
+<script src="js/view3d.js?v=3681a7c7"></script>
+<script src="js/audio.js?v=c5ed2e72"></script>
+<script src="js/icons.js?v=0135bdc9"></script>
+<script src="js/story.js?v=40723d2b"></script>
+<script src="js/advisor_audio.js?v=1f4c1782"></script>
+<script src="js/advisor.js?v=40a561b2"></script>
+<script src="js/foe.js?v=553f3c51"></script>
+<script src="js/deck.js?v=a43c7801"></script>
+<script src="js/ui.js?v=c6288d9f"></script>
+<script src="js/tutorial.js?v=7128732c"></script>
+<script src="js/cinema.js?v=3a87cf4a"></script>
+<script src="js/peek.js?v=37ad900d"></script>
+<script src="js/plates.js?v=66e54bfe"></script>
+<script src="js/teller.js?v=1e304c06"></script>
+<script src="js/story_audio.js?v=d1fe1923"></script>
+<script src="js/main.js?v=d2a50ee1"></script>
+</body>
+</html>
